@@ -1,0 +1,6 @@
+@DotNet2009_HostAddress = http://localhost:5239
+
+GET {{DotNet2009_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
